@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "DLX (Dialogue Layer eXtended)"
+version: "v1.2.2"
+message: "If you use this work, please cite it."
+authors:
+  - family-names: "Surkov"
+    given-names: "Oleg"
+repository-url: "https://github.com/IndrasNet108/dlx-prior-art"
+release-date: "2026-01-25"
