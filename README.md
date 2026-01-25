@@ -16,3 +16,5 @@ Release reference:
 
 Verification:
 - MANIFEST_CORE_SHA256.txt provides SHA-256 hashes for dlx-core files.
+
+GPG signing check: 2026-01-25
