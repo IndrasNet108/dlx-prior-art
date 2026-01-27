@@ -3,12 +3,13 @@ DLX (Dialogue Layer eXtended)
 Copyright (c) 2026 Oleg Surkov
 All rights reserved unless otherwise specified.
 
-Canonical source:
+Disclosure source:
 - Repository: https://github.com/IndrasNet108/dlx-prior-art
 - Release: v1.2.2
 
-This repository contains the authoritative reference materials for DLX v1.2.2,
-including normative ISO documents, evidence schemas, and proof tooling.
+This repository is a prior-art disclosure surface. It records declared identifiers
+and reference artifacts only. It does not host executable core code and does not
+prove correctness, completeness, compliance, or execution of any system.
 
 Attribution:
 DLX core concept and implementation were authored by Oleg Surkov.

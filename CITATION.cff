@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 title: "DLX (Dialogue Layer eXtended)"
 version: "v1.2.2"
-message: "If you use this work, please cite it."
+message: "Prior-art disclosure record. This repository does not prove correctness or execution."
 authors:
   - family-names: "Surkov"
     given-names: "Oleg"

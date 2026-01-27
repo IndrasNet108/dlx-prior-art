@@ -17,10 +17,10 @@ Governed by: docs/ISO_INDEX.md
 - Included components:
 - Excluded components:
 
-## 5. Verifiability model
-- Evidence schema version:
-- Verification commands:
-- Conformance suite references:
+## 5. Disclosure model
+- Evidence schema version (declared):
+- Declared identifiers (hashes):
+- Conformance references (if any):
 
 ## 6. Version + hash reference
 - Release tag:

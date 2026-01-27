@@ -1,20 +1,24 @@
 # DLX Prior Art
 
-Status: Public prior-art archive (no core code).
+Status: Public prior-art disclosure (no core code).
 
-This repository contains canonical reference artifacts for DLX v1.2.2.
-Core code is not hosted here.
+This repository records prior-art disclosures and declared identifiers only.
+It does not host executable core code and does not prove correctness, completeness,
+compliance, or execution of any system. All guarantees and decisions remain external
+to this repository.
 
-Contents:
+Contents (disclosure artifacts):
 - CITATION.cff
 - NOTICE
 - DESIGN_NOTE.md (template-based)
 - MANIFEST_CORE_SHA256.txt
+- MANIFEST_CORE_SHA256.txt.asc
 
 Release reference:
 - v1.2.2
 
-Verification:
-- MANIFEST_CORE_SHA256.txt provides SHA-256 hashes for dlx-core files.
+Declared identifiers:
+- MANIFEST_CORE_SHA256.txt lists declared hashes for referenced artifacts.
+- MANIFEST_CORE_SHA256.txt.asc binds the manifest to an author and time only.
 
-Signed release manifest: v1.2.2 (2026-01-25)
+GPG signing check: 2026-01-25 (provenance only, not correctness)

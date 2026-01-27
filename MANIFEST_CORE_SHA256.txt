@@ -1,3 +1,5 @@
+# Declared identifiers only. Hashes identify claims, not behavior.
+# No hash or signature implies correctness, completeness, or execution.
 44c92e3a70ad3307b7056871c2bdb096d8bfa9373f5bf06a79bb6324a20ff2fb  ./.gitignore
 52bffaf722b0b7aa67b98dcf0aaf1eb620bb9557e25d1e43e924f658115ed84c  ./Cargo.toml
 50be2fd696d5b2f09d8434accc44ec1184282082042e0cee51557128572b18b4  ./src/dlx/mod.rs
