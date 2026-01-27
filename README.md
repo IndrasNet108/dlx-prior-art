@@ -4,8 +4,8 @@ Status: Public prior-art disclosure (no core code).
 
 This repository records prior-art disclosures and declared identifiers only.
 It does not host executable core code and does not prove correctness, completeness,
-compliance, or execution of any system. All guarantees and decisions remain external
-to this repository.
+compliance, or execution of any system. All guarantees, decisions, and correctness
+claims remain external to this repository.
 
 Contents (disclosure artifacts):
 - CITATION.cff
