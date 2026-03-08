@@ -16,6 +16,8 @@ Contents (disclosure artifacts):
 
 Release reference:
 - v1.2.2
+- Concept DOI: https://doi.org/10.5281/zenodo.18862311
+- Version DOI: https://doi.org/10.5281/zenodo.18862312
 
 Declared identifiers:
 - MANIFEST_CORE_SHA256.txt lists declared hashes for referenced artifacts.
